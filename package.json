@@ -61,7 +61,7 @@
     "next-plausible": "^3.12.2",
     "next-seo": "^6.6.0",
     "node-s3-url-encode": "^0.0.4",
-    "nodemailer": "^6.9.15",
+    "nodemailer": "^9.0.1",
     "nostr": "^0.2.8",
     "nostr-tools": "^2.8.0",
     "nprogress": "^0.2.0",
